@@ -26,6 +26,8 @@ async def main():
     if health_check_opts.enabled:
         from src.health import HealthCheckServer
 
+import utils.transport
+import utils.session
         health_check_server = HealthCheckServer()
         try:
             await health_check_server.start(
